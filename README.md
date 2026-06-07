@@ -149,7 +149,7 @@ Further improvements can include:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Shilpachhatani/Bank-Customer-Churn-Prediction.git
+git clone https://github.com/yashkumar23/Bank-Customer-Churn-Prediction.git
 
 # 2. Navigate to the project directory
 cd Customer-Churn-Prediction
@@ -169,5 +169,5 @@ Please open an issue or submit a pull request for suggestions or improvements.
 
 For questions or collaboration:
 
-- GitHub: `Shilpachhatani`
-- Email: `shilpachhatani669@gmail.com`.
+- **GitHub**: `yashkumar23`
+- **Email**: yashchhatani7@gmail.com 
